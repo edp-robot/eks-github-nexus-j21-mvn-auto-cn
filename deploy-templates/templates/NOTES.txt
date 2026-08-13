@@ -1,0 +1,1 @@
+1. Application j21-mvn-auto-cn has been successfully deployed!!
